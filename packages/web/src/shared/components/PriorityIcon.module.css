@@ -1,0 +1,23 @@
+.icon {
+  flex-shrink: 0;
+}
+
+.none {
+  color: var(--color-priority-none);
+}
+
+.urgent {
+  color: var(--color-priority-urgent);
+}
+
+.high {
+  color: var(--color-priority-high);
+}
+
+.medium {
+  color: var(--color-priority-medium);
+}
+
+.low {
+  color: var(--color-priority-low);
+}

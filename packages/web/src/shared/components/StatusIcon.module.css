@@ -1,0 +1,23 @@
+.icon {
+  flex-shrink: 0;
+}
+
+.backlog {
+  color: var(--color-status-backlog);
+}
+
+.todo {
+  color: var(--color-status-todo);
+}
+
+.inProgress {
+  color: var(--color-status-in-progress);
+}
+
+.done {
+  color: var(--color-status-done);
+}
+
+.cancelled {
+  color: var(--color-status-cancelled);
+}
